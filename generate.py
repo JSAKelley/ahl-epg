@@ -26,7 +26,7 @@ for g in games:
     ids=[]; names=[]
     for side in ("home","away"):
         prefix="visiting" if side=="away" else "home"
-        tid=get(g,side+"_team_id",prefix+"_team_id",prefix+"_id")
+        tid=get(g,side+"_team_id",prefix+"_team_id",prefix+"_id",prefix+"_team")
         name=get(g,side+"_team_name",prefix+"_team_name",side+"_team_name_full",prefix+"_team_name_full",prefix+"_long_name",prefix+"_team")
         if not tid or not name: raise ValueError("Unknown team fields: "+str(list(g)))
         cid="AHL."+str(tid)
