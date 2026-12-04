@@ -128,7 +128,7 @@
     <display-name>Wilkes-Barre/Scranton Penguins</display-name>
     <icon src="https://assets.leaguestat.com/ahl/logos/316.png" />
   </channel>
-  <programme channel="AHL.307" start="20261202000000 +0000" stop="20261206000500 +0000">
+  <programme channel="AHL.307" start="20261203000000 +0000" stop="20261206000500 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -178,12 +178,12 @@
     <desc lang="en">AHL Hockey | NBT Bank Arena</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.307" start="20261213020000 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.307" start="20261213020000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.309" start="20261202000000 +0000" stop="20261205000500 +0000">
+  <programme channel="AHL.309" start="20261203000000 +0000" stop="20261205000500 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -243,12 +243,12 @@
     <desc lang="en">AHL Hockey | MassMutual Center</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.309" start="20261217030500 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.309" start="20261217030500 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.313" start="20261202000000 +0000" stop="20261203000500 +0000">
+  <programme channel="AHL.313" start="20261203000000 +0000" stop="20261203000500 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -308,12 +308,7 @@
     <desc lang="en">AHL Hockey | Mohegan Arena at Casey Plaza</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.313" start="20261214010500 +0000" stop="20261218000000 +0000">
-    <title lang="en">No Game Scheduled</title>
-    <desc lang="en">AHL Hockey</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.316" start="20261202000000 +0000" stop="20261203000000 +0000">
+  <programme channel="AHL.313" start="20261214010500 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -383,12 +378,12 @@
     <desc lang="en">AHL Hockey | Mohegan Arena at Casey Plaza</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.316" start="20261216023500 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.316" start="20261216023500 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.319" start="20261202000000 +0000" stop="20261203000500 +0000">
+  <programme channel="AHL.319" start="20261203000000 +0000" stop="20261203000500 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -448,12 +443,7 @@
     <desc lang="en">AHL Hockey | Giant Center</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.319" start="20261214010000 +0000" stop="20261218000000 +0000">
-    <title lang="en">No Game Scheduled</title>
-    <desc lang="en">AHL Hockey</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.321" start="20261202000000 +0000" stop="20261203000000 +0000">
+  <programme channel="AHL.319" start="20261214010000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -533,12 +523,7 @@
     <desc lang="en">AHL Hockey | Canada Life Centre</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.321" start="20261216183000 +0000" stop="20261218000000 +0000">
-    <title lang="en">No Game Scheduled</title>
-    <desc lang="en">AHL Hockey</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.323" start="20261202000000 +0000" stop="20261203000000 +0000">
+  <programme channel="AHL.321" start="20261216183000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -598,12 +583,12 @@
     <desc lang="en">AHL Hockey | Blue Cross Arena</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.323" start="20261217030500 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.323" start="20261217030500 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.324" start="20261202000000 +0000" stop="20261205000000 +0000">
+  <programme channel="AHL.324" start="20261203000000 +0000" stop="20261205000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -663,22 +648,12 @@
     <desc lang="en">AHL Hockey | Blue Cross Arena</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.324" start="20261217030500 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.324" start="20261217030500 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.327" start="20261202000000 +0000" stop="20261202010000 +0000">
-    <title lang="en">No Game Scheduled</title>
-    <desc lang="en">AHL Hockey</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.327" start="20261202010000 +0000" stop="20261202040000 +0000">
-    <title lang="en">Texas Stars at Milwaukee Admirals</title>
-    <desc lang="en">AHL Hockey | UW-Milwaukee Panther Arena</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.327" start="20261202040000 +0000" stop="20261206000000 +0000">
+  <programme channel="AHL.327" start="20261203000000 +0000" stop="20261206000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -738,12 +713,7 @@
     <desc lang="en">AHL Hockey | Allstate Arena</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.327" start="20261216200000 +0000" stop="20261218000000 +0000">
-    <title lang="en">No Game Scheduled</title>
-    <desc lang="en">AHL Hockey</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.328" start="20261202000000 +0000" stop="20261203000000 +0000">
+  <programme channel="AHL.327" start="20261216200000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -793,22 +763,12 @@
     <desc lang="en">AHL Hockey | H-E-B Center at Cedar Park</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.328" start="20261213040000 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.328" start="20261213040000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.330" start="20261202000000 +0000" stop="20261202010000 +0000">
-    <title lang="en">No Game Scheduled</title>
-    <desc lang="en">AHL Hockey</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.330" start="20261202010000 +0000" stop="20261202040000 +0000">
-    <title lang="en">Chicago Wolves at Iowa Wild</title>
-    <desc lang="en">AHL Hockey | Casey’s Center</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.330" start="20261202040000 +0000" stop="20261206010000 +0000">
+  <programme channel="AHL.330" start="20261203000000 +0000" stop="20261206010000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -868,12 +828,7 @@
     <desc lang="en">AHL Hockey | Allstate Arena</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.330" start="20261216200000 +0000" stop="20261218000000 +0000">
-    <title lang="en">No Game Scheduled</title>
-    <desc lang="en">AHL Hockey</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.335" start="20261202000000 +0000" stop="20261203000000 +0000">
+  <programme channel="AHL.330" start="20261216200000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -933,12 +888,12 @@
     <desc lang="en">AHL Hockey | Coca-Cola Coliseum</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.335" start="20261216030000 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.335" start="20261216030000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.372" start="20261202000000 +0000" stop="20261205010000 +0000">
+  <programme channel="AHL.372" start="20261203000000 +0000" stop="20261205010000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -998,12 +953,7 @@
     <desc lang="en">AHL Hockey | Canada Life Centre</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.372" start="20261216183000 +0000" stop="20261218000000 +0000">
-    <title lang="en">No Game Scheduled</title>
-    <desc lang="en">AHL Hockey</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.373" start="20261202000000 +0000" stop="20261203000000 +0000">
+  <programme channel="AHL.372" start="20261216183000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -1063,22 +1013,12 @@
     <desc lang="en">AHL Hockey | Rocket Arena</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.373" start="20261212210000 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.373" start="20261212210000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.380" start="20261202000000 +0000" stop="20261202010000 +0000">
-    <title lang="en">No Game Scheduled</title>
-    <desc lang="en">AHL Hockey</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.380" start="20261202010000 +0000" stop="20261202040000 +0000">
-    <title lang="en">Texas Stars at Milwaukee Admirals</title>
-    <desc lang="en">AHL Hockey | UW-Milwaukee Panther Arena</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.380" start="20261202040000 +0000" stop="20261205030000 +0000">
+  <programme channel="AHL.380" start="20261203000000 +0000" stop="20261205030000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -1118,12 +1058,12 @@
     <desc lang="en">AHL Hockey | H-E-B Center at Cedar Park</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.380" start="20261213040000 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.380" start="20261213040000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.384" start="20261202000000 +0000" stop="20261205000000 +0000">
+  <programme channel="AHL.384" start="20261203000000 +0000" stop="20261205000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -1193,22 +1133,12 @@
     <desc lang="en">AHL Hockey | Mohegan Arena at Casey Plaza</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.384" start="20261216023500 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.384" start="20261216023500 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.389" start="20261202000000 +0000" stop="20261202010000 +0000">
-    <title lang="en">No Game Scheduled</title>
-    <desc lang="en">AHL Hockey</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.389" start="20261202010000 +0000" stop="20261202040000 +0000">
-    <title lang="en">Chicago Wolves at Iowa Wild</title>
-    <desc lang="en">AHL Hockey | Casey’s Center</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.389" start="20261202040000 +0000" stop="20261206000000 +0000">
+  <programme channel="AHL.389" start="20261203000000 +0000" stop="20261206000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -1258,12 +1188,7 @@
     <desc lang="en">AHL Hockey | Canada Life Centre</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.389" start="20261213220000 +0000" stop="20261218000000 +0000">
-    <title lang="en">No Game Scheduled</title>
-    <desc lang="en">AHL Hockey</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.390" start="20261202000000 +0000" stop="20261203000000 +0000">
+  <programme channel="AHL.389" start="20261213220000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -1323,22 +1248,12 @@
     <desc lang="en">AHL Hockey | NBT Bank Arena</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.390" start="20261213020000 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.390" start="20261213020000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.402" start="20261202000000 +0000" stop="20261202030000 +0000">
-    <title lang="en">No Game Scheduled</title>
-    <desc lang="en">AHL Hockey</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.402" start="20261202030000 +0000" stop="20261202060000 +0000">
-    <title lang="en">Bakersfield Condors at San Jose Barracuda</title>
-    <desc lang="en">AHL Hockey | Tech CU Arena</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.402" start="20261202060000 +0000" stop="20261206031000 +0000">
+  <programme channel="AHL.402" start="20261203000000 +0000" stop="20261206031000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -1398,12 +1313,12 @@
     <desc lang="en">AHL Hockey | Dignity Health Arena</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.402" start="20261217054000 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.402" start="20261217054000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.403" start="20261202000000 +0000" stop="20261203030000 +0000">
+  <programme channel="AHL.403" start="20261203000000 +0000" stop="20261203030000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -1473,22 +1388,12 @@
     <desc lang="en">AHL Hockey | Tucson Convention Center Arena</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.403" start="20261217043000 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.403" start="20261217043000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.404" start="20261202000000 +0000" stop="20261202030000 +0000">
-    <title lang="en">No Game Scheduled</title>
-    <desc lang="en">AHL Hockey</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.404" start="20261202030000 +0000" stop="20261202060000 +0000">
-    <title lang="en">San Diego Gulls at Henderson Silver Knights</title>
-    <desc lang="en">AHL Hockey | Lee’s Family Forum</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.404" start="20261202060000 +0000" stop="20261205030000 +0000">
+  <programme channel="AHL.404" start="20261203000000 +0000" stop="20261205030000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -1548,22 +1453,12 @@
     <desc lang="en">AHL Hockey | Blue Federal Credit Union Arena</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.404" start="20261217050500 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.404" start="20261217050500 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.405" start="20261202000000 +0000" stop="20261202030000 +0000">
-    <title lang="en">No Game Scheduled</title>
-    <desc lang="en">AHL Hockey</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.405" start="20261202030000 +0000" stop="20261202060000 +0000">
-    <title lang="en">Bakersfield Condors at San Jose Barracuda</title>
-    <desc lang="en">AHL Hockey | Tech CU Arena</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.405" start="20261202060000 +0000" stop="20261205030000 +0000">
+  <programme channel="AHL.405" start="20261203000000 +0000" stop="20261205030000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -1623,12 +1518,12 @@
     <desc lang="en">AHL Hockey | Acrisure Arena</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.405" start="20261217060000 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.405" start="20261217060000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.411" start="20261202000000 +0000" stop="20261205000500 +0000">
+  <programme channel="AHL.411" start="20261203000000 +0000" stop="20261205000500 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -1688,12 +1583,12 @@
     <desc lang="en">AHL Hockey | MassMutual Center</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.411" start="20261217030500 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.411" start="20261217030500 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.412" start="20261202000000 +0000" stop="20261203030000 +0000">
+  <programme channel="AHL.412" start="20261203000000 +0000" stop="20261203030000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -1763,12 +1658,7 @@
     <desc lang="en">AHL Hockey | Tucson Convention Center Arena</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.412" start="20261217043000 +0000" stop="20261218000000 +0000">
-    <title lang="en">No Game Scheduled</title>
-    <desc lang="en">AHL Hockey</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.413" start="20261202000000 +0000" stop="20261203000000 +0000">
+  <programme channel="AHL.412" start="20261217043000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -1818,12 +1708,7 @@
     <desc lang="en">AHL Hockey | CIBC Place</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.413" start="20261217030000 +0000" stop="20261218000000 +0000">
-    <title lang="en">No Game Scheduled</title>
-    <desc lang="en">AHL Hockey</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.415" start="20261202000000 +0000" stop="20261203000000 +0000">
+  <programme channel="AHL.413" start="20261217030000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -1893,12 +1778,12 @@
     <desc lang="en">AHL Hockey | CIBC Place</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.415" start="20261217030000 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.415" start="20261217030000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.419" start="20261202000000 +0000" stop="20261205000000 +0000">
+  <programme channel="AHL.419" start="20261203000000 +0000" stop="20261205000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -1958,22 +1843,12 @@
     <desc lang="en">AHL Hockey | Blue Federal Credit Union Arena</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.419" start="20261217050500 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.419" start="20261217050500 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.437" start="20261202000000 +0000" stop="20261202030000 +0000">
-    <title lang="en">No Game Scheduled</title>
-    <desc lang="en">AHL Hockey</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.437" start="20261202030000 +0000" stop="20261202060000 +0000">
-    <title lang="en">San Diego Gulls at Henderson Silver Knights</title>
-    <desc lang="en">AHL Hockey | Lee’s Family Forum</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.437" start="20261202060000 +0000" stop="20261206000000 +0000">
+  <programme channel="AHL.437" start="20261203000000 +0000" stop="20261206000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -2033,12 +1908,12 @@
     <desc lang="en">AHL Hockey | Dignity Health Arena</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.437" start="20261217054000 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.437" start="20261217054000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.440" start="20261202000000 +0000" stop="20261206000000 +0000">
+  <programme channel="AHL.440" start="20261203000000 +0000" stop="20261206000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -2098,12 +1973,12 @@
     <desc lang="en">AHL Hockey | Rogers Forum</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.440" start="20261217050000 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.440" start="20261217050000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.444" start="20261202000000 +0000" stop="20261203030000 +0000">
+  <programme channel="AHL.444" start="20261203000000 +0000" stop="20261203030000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -2173,12 +2048,12 @@
     <desc lang="en">AHL Hockey | Scotiabank Saddledome</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.444" start="20261214000000 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.444" start="20261214000000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.445" start="20261202000000 +0000" stop="20261203030000 +0000">
+  <programme channel="AHL.445" start="20261203000000 +0000" stop="20261203030000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -2248,12 +2123,7 @@
     <desc lang="en">AHL Hockey | Acrisure Arena</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.445" start="20261217060000 +0000" stop="20261218000000 +0000">
-    <title lang="en">No Game Scheduled</title>
-    <desc lang="en">AHL Hockey</desc>
-    <category lang="en">Sports</category>
-  </programme>
-  <programme channel="AHL.457" start="20261202000000 +0000" stop="20261203000000 +0000">
+  <programme channel="AHL.445" start="20261217060000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
@@ -2323,7 +2193,7 @@
     <desc lang="en">AHL Hockey | Rogers Forum</desc>
     <category lang="en">Sports</category>
   </programme>
-  <programme channel="AHL.457" start="20261217050000 +0000" stop="20261218000000 +0000">
+  <programme channel="AHL.457" start="20261217050000 +0000" stop="20261219000000 +0000">
     <title lang="en">No Game Scheduled</title>
     <desc lang="en">AHL Hockey</desc>
     <category lang="en">Sports</category>
